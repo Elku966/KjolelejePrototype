@@ -1,18 +1,5 @@
-Screen forside - Elif  
 
-Screen til kurv – Amalie 
-
-Screen til betaling samt implementering af Stripe - Neda 
-
-Knap på forsiden til at se kjoler -Elif 
-
-Knap til at tilføje en kjole til kurv - Amalie 
-
-Database firebase - Amalie  
-
-Ai Personal Shopper herunder implementering af OpenAi - Elif og Amalie 
-
-Videolink: https://youtu.be/arvdatxsJMw
+Videolink: https://youtu.be/cLZUlwS-dFI
 
 # Luxury Rentals
 
